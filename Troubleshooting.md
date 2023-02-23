@@ -5,14 +5,14 @@ This page contains a list of common causes of the Rainmeter and browser plugins 
 ### Firefox block the connection on most sites with default settings.
 
 Firefox by default does not have an exception for unencrypted websockets for localhost like all other browsers. Thus you will need to go to the about:config page and set network.websocket.allowInsecureFromHTTPS to true by double clicking it.
-<img src="https://raw.githubusercontent.com/xXNickznXx/WNP-Browser-Extension-Continuation/main/.wiki/firefoxOptionTweak.png" />
+![firefoxOptionTweak](https://raw.githubusercontent.com/xXNickznXx/WNP-Browser-Extension-Continuation/main/.wiki/firefoxOptionTweak.png)
 
 ## All versions
 
 ### Windows firewall is blocking Rainmeter requests
 
-While this can affect more than just WebNowPlaying if Rainmeter is blocked by your firewall then it will not work at all. The quickest way to change this for most people is to type "Allow an app through the Windows Firewall" into start and open the program. Hit change settings in the top right and go down to Rainmeter in the list and allow it on both private and public networks.  
-<img src="https://raw.githubusercontent.com/xXNickznXx/WNP-Browser-Extension-Continuation/main/.wiki/firewallTweak.png" />
+While this can affect more than just WebNowPlaying if Rainmeter is blocked by your firewall then it will not work at all. The quickest way to change this for most people is to type "Allow an app through the Windows Firewall" into start and open the program. Hit change settings in the top right and go down to Rainmeter in the list and allow it on both private and public networks.
+![firewallTweak](https://raw.githubusercontent.com/xXNickznXx/WNP-Browser-Extension-Continuation/main/.wiki/firewallTweak.png)
 
 ### Try rebooting
 
